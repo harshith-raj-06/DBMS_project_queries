@@ -1,5 +1,3 @@
-
-
 CREATE FUNCTION GetJourneyDuration(
     departure_time DATETIME,
     arrival_time DATETIME
